@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berlin House Cleaning Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2bb0ed;
+      --secondary: #0f4c75;
+      --light: #f7fbff;
+      --dark: #1a1a1a;
+      --accent: #a7e0ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--light), #ffffff);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .cta-button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: white;
+      color: var(--secondary);
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 2.2rem;
+      color: var(--secondary);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about div {
+      background: white;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    }
+
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    }
+
+    footer {
+      background: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 60px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .about,
+      .contact {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Berlin House Cleaning Services</h1>
+    <p>Professional, reliable, and affordable house cleaning services across Berlin. We keep your home spotless so you can relax.</p>
+    <a href="#contact" class="cta-button">Clean Space! Clear minds.</a>
+  </header>
+
+  <section>
+    <div class="section-title">
+      <h2>Our Services</h2>
+    </div>
+    <div class="services">
+      <div class="card">
+        <h3>Regular Home Cleaning</h3>
+        <p>Weekly or bi-weekly cleaning to keep your home fresh and organized.</p>
+      </div>
+      <div class="card">
+        <h3>Deep Cleaning</h3>
+        <p>Thorough cleaning for kitchens, bathrooms, and hard-to-reach areas.</p>
+      </div>
+      <div class="card">
+        <h3>Move-In / Move-Out</h3>
+        <p>Perfect for renters and landlords who need a spotless property.</p>
+      </div>
+      <div class="card">
+        <h3>Office Cleaning</h3>
+        <p>Clean and professional workspaces for small offices in Berlin.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>About Us</h2>
+    </div>
+    <div class="about">
+      <div>
+        <p>
+          We are a Berlin-based house cleaning business dedicated to quality, trust, and customer satisfaction. Our trained cleaners use eco-friendly products and pay attention to every detail.
+        </p>
+        <p style="margin-top:15px;">
+          Whether you live in an apartment or a house, we tailor our services to your needs.
+        </p>
+      </div>
+      <div>
+        <p><strong>Why choose us?</strong></p>
+        <ul style="margin-top:10px; padding-left:18px;">
+          <li>✔ Trusted & insured cleaners</li>
+          <li>✔ Affordable pricing</li>
+          <li>✔ Flexible scheduling</li>
+          <li>✔ Serving all Berlin areas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-title">
+      <h2>Contact & Location</h2>
+    </div>
+    <div class="contact">
+      <div class="contact-box">
+        <h3>Get in Touch</h3>
+        <p><strong>Phone:</strong> +49 17632965372</p>
+        <p><strong>Email:</strong> berlinhousecleaning@gmail.com</p>
+        <p><strong>Website:</strong> www.berlin_house_cleaning.de</p>
+        <p style="margin-top:10px;">
+          Follow us on social media:<br>
+         • Facebook- berlinhousecleaning. • WhatsApp +4917632965372.
+        </p>
+      </div>
+      <div class="contact-box">
+        <h3>Where to Find Us</h3>
+        <p>📍Berlin, Germany</p>
+        <p style="margin-top:10px;">We serve all districts including Spandau, Mitte, Neukölln, Kreuzberg, Prenzlauer Berg, Charlottenburg, and many more.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Berlin House Cleaning Services. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
